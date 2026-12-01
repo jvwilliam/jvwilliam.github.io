@@ -205,18 +205,6 @@ p {
   width: 100%;
 }
 
-.top-nav .brand-link {
-  font-size: 1.1rem;
-  font-weight: 700;
-  letter-spacing: 0.08rem;
-  color: var(--nav-text-color);
-}
-
-.top-nav .brand-link:hover,
-.top-nav .brand-link:focus {
-  text-decoration: none;
-}
-
 .top-nav .nav-list {
   display: flex;
   align-items: center;
