@@ -1,0 +1,3 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 80 80" fill="none" stroke="#E5EDF4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="ai assisted qa testing">
+<defs><mask id="lens-cutout" maskUnits="userSpaceOnUse" x="0" y="0" width="80" height="80"><rect width="80" height="80" fill="white"/><circle cx="55" cy="49" r="16.5" fill="black"/></mask></defs><g mask="url(#lens-cutout)"><rect x="8" y="23" width="37" height="32" rx="5"/><path d="M17 17V23M27 17V23M37 17V23M17 55V61M27 55V61M37 55V61M2 32H8M2 46H8M45 32H51M45 46H51"/><path d="M15 44L21 30L27 44M17.5 39H24.5M33 30V44" stroke="#FE4A00"/></g><circle cx="55" cy="49" r="15"/><path d="M66 60L76 70"/><path d="M48 49L53 54L62 44" stroke="#FE4A00"/>
+</svg>
