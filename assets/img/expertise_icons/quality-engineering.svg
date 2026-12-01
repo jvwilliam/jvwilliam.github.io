@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 80 80" fill="none" stroke="#E5EDF4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Quality engineering">
+  <rect x="5" y="30" width="20" height="20" rx="4"/>
+  <rect x="30" y="30" width="20" height="20" rx="4" stroke="#FE4A00"/>
+  <rect x="55" y="30" width="20" height="20" rx="4"/>
+  <path d="M25 40H30M50 40H55"/>
+  <path d="M34.5 40L38 43.5L45.5 36" stroke="#FE4A00"/>
+  <path d="M15 23C15 8 65 4 65 16V23M59 17L65 23L71 17"/>
+  <path d="M65 57C65 72 15 76 15 64V57M9 63L15 57L21 63"/>
+</svg>

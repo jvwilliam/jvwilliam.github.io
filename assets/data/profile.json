@@ -46,7 +46,7 @@
             "position" : "Test Engineer · Web Application Testing",
             "location" : "Abu Dhabi · United Arab Emirates",
             "duration" : "Mar 2024 · Present",
-            "description" : "Leads the QA activities for high-impact web application features used by a large global sports federation. My responsibilities include developing test strategies, performing functional and exploratory testing, validating critical user workflows, developing and maintaining end-to-end test automation, and collaborating with product and development teams to identify risks and improve release quality."
+            "description" : "Leads the QA activities for a global sports federation. These activities include developing test strategies, performing functional and exploratory testing, validating critical user workflows, developing and maintaining end-to-end test automation, and collaborating with product and development teams to identify risks and improve release quality."
         }
     ],
     "animatedText" : [
@@ -62,31 +62,31 @@
             "id": 1,
             "title": "Front-End & Functional Testing",
             "description": "Ensure a reliable user experience by catching critical defects early, validating key workflows, and automating regression checks to reduce release risks and costly production issues.",
-            "icon": "assets/img/expertise_icons/functional-testing.png"
+            "icon": "assets/img/expertise_icons/functional-testing.svg"
         },
         {
             "id": 2,
             "title": "Web Application Security Testing",
             "description": "Assess authentication, access control, input handling, and business logic to uncover common vulnerabilities and security risks.",
-            "icon": "assets/img/expertise_icons/web-sec.png"
+            "icon": "assets/img/expertise_icons/web-application-security-testing.svg"
         },
         {
             "id": 3,
             "title": "Quality Engineering",
             "description": "Establish practical QA standards, coordinate test execution, and improve release readiness across the software lifecycle.",
-            "icon": "assets/img/expertise_icons/quality-engineering.png"
+            "icon": "assets/img/expertise_icons/quality-engineering.svg"
         },
         {
             "id": 4,
             "title": "Fractional QA Support",
             "description": "Get experienced QA support without adding a full-time role. Set testing priorities, improve release readiness, and build a practical quality process around your team’s needs.",
-            "icon": "assets/img/expertise_icons/management-leadership.png"
+            "icon": "assets/img/expertise_icons/fractional-qa-support.svg"
         },
         {
             "id": 5,
             "title": "AI-Assisted QA & Testing",
             "description": "Leverage AI to accelerate test design, improve test coverage, and streamline automation. Combine AI-assisted analysis with proven QA practices to identify defects and deliver reliable, actionable test results.",
-            "icon": "assets/img/expertise_icons/quality-engineering.png"
+            "icon": "assets/img/expertise_icons/ai-assisted-qa-testing.svg"
         }
     ],
     "programmingLang" : [
