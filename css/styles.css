@@ -205,6 +205,11 @@ p {
   width: 100%;
 }
 
+.top-nav .brand-link img {
+  height: 35px;
+  aspect-ratio: 33 / 7;
+}
+
 .top-nav .nav-list {
   display: flex;
   align-items: center;
@@ -289,6 +294,10 @@ p {
 @media (max-width: 768px) {
   .top-nav-inner {
     flex-wrap: wrap;
+  }
+
+  .top-nav .brand-link img {
+    height: 32px;
   }
 
   .hamburger-menu {
